@@ -40,10 +40,10 @@ This project ports the macOS ELABS-RLX-02-LXR02-CLONE-VST (Rust + nih-plug + egu
 
 They can be imported as .ZIP inside the VST3 under Browser.
 
-Original LXR Presets:
+Original LXR-01 Presets (compatible):
 http://sonic-potions.com/public/SdCardImage.zip
 
-LXR-01 Presets under Downloads:
+LXR-02-Presets under Downloads:
 https://www.ericasynths.lv/drum-synthesizer-lxr-02-1132/
 
 ---
